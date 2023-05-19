@@ -121,7 +121,7 @@
 |   height   |                  integer                   |   선택   |           이미지 파일 높이           |
 |    _uid    |                   string                   |   필수   |            유저의 고유 키            |
 
-
+## Reference
 
 *Category Type
 

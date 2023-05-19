@@ -49,14 +49,17 @@
       "deadline":20230519,
       "repeat":"everyDay",
       "alarm":20230519,
+      "finish":false,
       "level":[
         {
           "index":1,
-          "text":"달리기"
+          "text":"달리기",
+          "_finish":true
         },
         {
           "index":2,
-          "text":"푸쉬업"
+          "text":"푸쉬업",
+          "_finish":false
         }
       ],
 
@@ -98,9 +101,11 @@
 |  deadline  |                  integer                   |   선택   |              기한 설정               |
 |   repeat   |  Repeat Type<sup>*Repeat Type 참고</sup>   |   선택   |              반복 설정               |
 |   alarm    |                  integer                   |   선택   |              알람 설정               |
+|   finsih   |                  boolean                   |   선택   |           todo의 완료 여부           |
 |   level    |                   object                   |   선택   |              단계 추가               |
 |   index    |                  integer                   |   필수   |             단계의 순서              |
 |    text    |                   string                   |   필수   |             단계의 내용              |
+|  _finish   |                  boolean                   |   선택   |  단계의 완료 여부 (default = false)  |
 |    memo    |                   object                   |   선택   |              메모 추가               |
 |   mtext    |                   string                   |   선택   |             메모의 내용              |
 | updatedAt  |                  interger                  |   필수   |            업데이트 시간             |

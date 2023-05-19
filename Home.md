@@ -18,3 +18,4 @@
 - [[GET] Todo 상세 조회](https://github.com/ohtaekwon/pretest/wiki/%5BGET%5D-Todo-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
 - [[POST] Todo 생성](https://github.com/ohtaekwon/pretest/wiki/%5BPOST%5D-Todo-%EC%83%9D%EC%84%B1)
 - [[PUT] Todo 업데이트](https://github.com/ohtaekwon/pretest/wiki/%5BPUT%5D-Todo-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)
+- [[DELETE] Todo 삭제](https://github.com/ohtaekwon/pretest/wiki/%5BDELETE%5D-Todo-%EC%82%AD%EC%A0%9C)

@@ -118,7 +118,7 @@
 |    type     |                    file                    |   필수   |       파일의 타입 ex) image/jpeg, mage/png       |
 |    width    |                  integer                   |   선택   |                 이미지 파일 너비                 |
 |   height    |                  integer                   |   선택   |                 이미지 파일 높이                 |
-| _uid_finsih |               stringboolean                | 필수선택 | 유저의 고유 키단계의 완료 여부 (default = false) |
+| _uid|               string       | 필수 | 유저의 고유 키 |
 
 *Category Type
 

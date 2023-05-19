@@ -22,7 +22,7 @@
 | Authorization | String |   필수   |            유저 로그인 토큰 인증키             |
 | Content-Type  | String |   필수   | 요청이 보내는 메시지 타입 ex) application/json |
 
-### Requestr Elements
+### Request Elements
 
 | Parameter |  Type   | Required |   Description    |
 | :-------: | :-----: | :------: | :--------------: |

@@ -1,5 +1,3 @@
-
-
 ## Request
 
 | Method |                   URL                   | Description |
@@ -22,11 +20,11 @@
 
 ### Request Body
 
-| Parameter |  Type  | Required | Description |
-| :-------: | :----: | :------: | :---------: |
-|   title   | string |   필수   | todo의 제목 |
-|  day | integer | 필수 | 금일 Day Code |
-| uid | string | 필수 | 유저 고유의 키 |
+| Parameter |  Type   | Required |  Description   |
+| :-------: | :-----: | :------: | :------------: |
+|   title   | string  |   필수   |  todo의 제목   |
+|    day    | integer |   필수   | 금일 Day Code  |
+|    uid    | string  |   필수   | 유저 고유의 키 |
 
 ### Example
 
@@ -46,6 +44,7 @@
   "uid": "(유저 고유키)",
   "id": "(param Id값)",
   "title": "운동하기",
+  "finish":false,
   "category": "",
   "deadline": 0,
   "repeat": "",
@@ -86,7 +85,7 @@
 |   height   |                  integer                   |   선택   |           이미지 파일 높이           |
 |    _uid    |                   string                   |   필수   |            유저의 고유 키            |
 
-
+## Reference
 
 *Category Type
 
@@ -109,4 +108,7 @@
 | everyMonths  | 매월        |
 | everyYears   | 매년        |
 | Yellow       | 노랑        |
+
+
+
 

@@ -2,7 +2,7 @@
 
 | Method |                   URL                   |     Description     |
 | :----: | :-------------------------------------: | :-----------------: |
-|  GET   | http://{SERVER_URL}/{VERSION}/api/tasks | 금일 Todo 목록 조회 |
+|  GET   | http://{SERVER_URL}/api/{VERSION}/tasks | 금일 Todo 목록 조회 |
 
 *공통
 

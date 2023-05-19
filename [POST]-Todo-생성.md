@@ -20,11 +20,13 @@
 | Authorization | String |   필수   |            유저 로그인 토큰 인증키             |
 | Content-Type  | String |   필수   | 요청이 보내는 메시지 타입 ex) application/json |
 
-### Requestr Elements
+### Request Body
 
 | Parameter |  Type  | Required | Description |
 | :-------: | :----: | :------: | :---------: |
 |   title   | string |   필수   | todo의 제목 |
+|  day | integer | 필수 | 금일 Day Code |
+| uid | string | 필수 | 유저 고유의 키 |
 
 ### Example
 
